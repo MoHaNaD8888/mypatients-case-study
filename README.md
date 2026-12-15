@@ -31,7 +31,7 @@ The app targets iOS 26.6 and later. It built with Xcode 27.2, and all 10 existin
 
 ## Screenshots and demo
 
-The simulator captures use fictional patient records and synthetic investigation images. The demonstration uses original text badges in the diagnosis views.
+The simulator captures use fictional patient records and synthetic investigation images. The demo video uses neutral text badges in the diagnosis views.
 
 [Watch the 28.13-second demo](media/mypatients-demo.mp4) to see diagnosis navigation, filtering and search, file creation, attachment and viewing, and a saved edit.
 
